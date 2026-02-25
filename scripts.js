@@ -1,7 +1,12 @@
+let humanScore = 0;
+let computerScore = 0;
+
 function getComputerChoice() {
   let num = Math.floor(Math.random() * 3) + 1;
   
   console.log(num);
+  
+  return 0;
 }
 
 function getHumanChoice() {
@@ -11,7 +16,6 @@ function getHumanChoice() {
 
   playBtn.addEventListener("click", () => {
     let userText = prompt("What's your pick?");
-
     userText = userText.toUpperCase();
 
     switch (userText) {
@@ -27,9 +31,27 @@ function getHumanChoice() {
     }
 
     console.log(userSelection);
+  
+    return userSelection;
   });
 }
 
-getHumanChoice();
+function playRound(humanChoice, computerChoice) {
+  console.log("Whoops, a tie!");
+  // Check for ties
+  if (humanChoice == computerChoice){
+  } else {
+    // Rock
+    if (humanChoice == 1) {
+      
+    }
+  }
+}
 
-getComputerChoice();
+let computerSelection = getComputerChoice();
+let humanSelection = getHumanChoice();
+
+if (humanSelection != 0)
+{
+  playRound(humanSelection, computerSelection);
+}
