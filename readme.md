@@ -1,6 +1,6 @@
-# Bootstrap 5 Simple Starter
+# Rock Paper Scissors Website
 
-This is a simple boilerplate for creating and customizing Bootstrap websites. Just run the watch command and customize Bootstrap by changing the variable values.
+This project aims to test out basic JS functionality via a rock, paper, scissors game. Just run the watch command and customize Bootstrap by changing the variable values.
 
 ## Usage
 
