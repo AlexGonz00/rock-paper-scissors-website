@@ -8,13 +8,77 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="bg-dark">
+  <header>
+    <div class="row">
+      <div class="col-12 text-center justify-items-center">
+        <h1>Rock | Paper | Scissors</h1>
+      </div>
+    </div>
+  </header>
+  
+  <div class="container px-4 px-lg-6">
+    <div class="row g-5">
+      <!-- Left Side -->
+      <div class="col-12 col-lg-5">
+        <!-- Scoreboard -->
+        <div class="row g-2 mb-2">
+          <div class="col-6 text-center justify-items-center">
+            <h3 class="text-success">You</h3>
+            <div class="plain-box bg-primary border border-3 border-secondary rounded-4">
+              <h2 class="text-success">3</h2>
+            </div>
+          </div>
+
+          <div class="col-6 text-center justify-items-center">
+            <h3 class="text-danger">Computer</h3>
+            <div class="plain-box bg-primary border border-3 border-secondary rounded-4">
+              <h2 class="text-danger">3</h2>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row text-center justify-items-center g-2">
+          <h3 class="text-light">Your Choice:</h3>
+          <div class="col-4 col-lg-12">
+            <button class="plain-box bg-primary border border-3 border-secondary rounded-4">
+              <h2 class="text-white fw-bold">Rock</h2>
+            </button>
+          </div>
+          <div class="col-4 col-lg-12">
+            <button class="plain-box bg-primary border border-3 border-secondary rounded-4">
+              <h2 class="text-white fw-bold">Paper</h2>
+            </button>
+          </div>
+          <div class="col-4 col-lg-12">
+            <button class="plain-box bg-primary border border-3 border-secondary rounded-4">
+              <h2 class="text-white fw-bold">Scissors</h2>
+            </button>
+          </div>
+        </div>
+        
+      </div>
+
+      <!-- Right Side -->
+      <div class="col-12 col-lg-7 mt-3 mt-lg-5 pt-lg-4">
+        <div class="row g-2 mb-2">
+          <div class="col">
+            <div class="plain-box-display bg-primary border border-3 border-secondary rounded-4"></div>
+          </div>
+        </div>
+        
+        <div class="bg-light">
+          <p>You: </p>
+        </div>
+      </div>
+    </div>    
+  </div>
+  
   <div class="row">
     <div class="col-12 text-center justify-items-center">
-      <h1>Rock | Paper | Scissors</h1>
       <button id="humanInput">Play The Game</button>
     </div>
   </div>
-
+  
   <div id="output">
       <p></p>
   </div>
